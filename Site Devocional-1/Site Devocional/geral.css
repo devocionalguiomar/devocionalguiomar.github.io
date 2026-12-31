@@ -1,0 +1,156 @@
+
+:root {
+    --verde: #173e2d;
+    --verde-escuro: #102b20;
+    --dourado: #c5a253;
+    --branco: #ffffff;
+    --fundo: #f5f5ef;
+    --texto: #26352c;
+    --cinza: #68746c;
+}
+
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 30px;
+}
+
+.cabecalho img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.cabecalho h2 {
+  font-size: 24px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.header {
+    background: white;
+    padding: 20px 0;
+    border-bottom: 1px solid #e8e8df;
+    position: relative;
+    z-index: 10;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--verde);
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--dourado);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--verde);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: var(--dourado);
+}
+
+.pagina {
+    min-height: 75vh;
+    padding-top: 75px;
+    padding-bottom: 90px;
+}
+
+.titulo-pagina {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: var(--dourado);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.titulo-pagina h1 {
+    color: var(--verde);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 56px);
+    margin: 12px 0;
+}
+
+.titulo-pagina h1 span {
+    color: var(--dourado);
+}
+
+.titulo-pagina p {
+    color: var(--cinza);
+    font-size: 16px;
+}
+
+.footer {
+    background: var(--verde-escuro);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .nav {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}

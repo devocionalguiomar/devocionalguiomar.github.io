@@ -1,0 +1,427 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --verde: #287A49;
+    --verde-escuro: #173E2D;
+    --preto: #111111;
+    --branco: #ffffff;
+    --fundo: #f7f8f7;
+    --texto: #292f2b;
+    --cinza: #737b75;
+}
+
+.eventos-banner,
+.eventos-conteudo,
+.convite-eventos {
+    font-family: 'Inter', sans-serif;
+}
+
+.eventos-banner *,
+.eventos-conteudo *,
+.convite-eventos * {
+    box-sizing: border-box;
+}
+
+.header {
+    background: var(--branco);
+    padding: 20px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.header .logo {
+    color: var(--verde);
+    font-family: 'Inter', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.header .logo span {
+    color: var(--preto);
+}
+
+.header .nav nav a {
+    color: var(--verde);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color .2s ease;
+}
+
+.header .nav nav a:hover,
+.header .nav nav a.ativo {
+    color: var(--preto);
+}
+
+.header .nav nav a.ativo::after {
+    background: var(--verde);
+}
+
+
+.eventos-banner {
+    background: var(--verde-escuro);
+    color: var(--branco);
+    padding: 105px 0 95px;
+    position: relative;
+    overflow: hidden;
+}
+
+.eventos-banner::after {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(255,255,255,.10);
+    border-radius: 50%;
+    right: -130px;
+    top: -180px;
+    pointer-events: none;
+}
+
+.banner-conteudo {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-legenda,
+.secao-legenda {
+    color: var(--branco);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.eventos-banner h1 {
+    color: var(--branco);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(38px, 5vw, 56px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 25px 0 20px;
+}
+
+.eventos-banner h1 span {
+    color: #b9dfc5;
+}
+
+.eventos-banner p {
+    max-width: 550px;
+    color: rgba(255,255,255,.88);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.banner-indicador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 42px;
+    color: rgba(255,255,255,.8);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.banner-indicador span {
+    width: 30px;
+    height: 2px;
+    background: var(--branco);
+}
+
+
+.eventos-conteudo {
+    background: var(--branco);
+    padding: 90px 0 105px;
+}
+
+.eventos-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.eventos-cabecalho .secao-legenda {
+    color: var(--verde);
+}
+
+.eventos-cabecalho h2 {
+    color: var(--preto);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.3;
+    margin-top: 12px;
+}
+
+.eventos-cabecalho > p {
+    max-width: 280px;
+    color: var(--cinza);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 38px 28px;
+    align-items: stretch;
+}
+
+.evento-card {
+    min-width: 0;
+    background: var(--branco);
+    border: 1px solid #e5ebe6;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(16, 43, 32, .06);
+    transition: transform .25s ease,
+                box-shadow .25s ease,
+                border-color .25s ease;
+}
+
+.evento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 28px rgba(16, 43, 32, .12);
+    border-color: var(--verde);
+}
+
+
+
+.evento-imagem {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #e9eee9;
+}
+
+.evento-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.evento-card:hover .evento-imagem img {
+    transform: scale(1.035);
+}
+
+
+.evento-info {
+    padding: 23px 22px 26px;
+    background: var(--branco);
+    border-top: 3px solid var(--verde);
+}
+
+
+.evento-numero {
+    display: inline-block;
+    background: #edf4ef;
+    color: var(--verde);
+    padding: 7px 11px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    margin-bottom: 12px;
+}
+
+
+.evento-info h3 {
+    color: var(--preto);
+    font-family: 'Inter', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -.4px;
+    line-height: 1.4;
+    margin: 3px 0 12px;
+    transition: color .2s ease;
+}
+
+.evento-card:hover .evento-info h3 {
+    color: var(--verde);
+}
+
+
+.evento-info p {
+    color: var(--cinza);
+    font-size: 13px;
+    line-height: 1.85;
+    max-width: 340px;
+    margin: 0;
+}
+
+
+.evento-info::after {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 3px;
+    background: var(--verde);
+    margin-top: 20px;
+    border-radius: 3px;
+}
+
+
+.convite-eventos {
+    background: var(--verde-escuro);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.convite-conteudo {
+    max-width: 720px;
+    margin: auto;
+}
+
+.convite-eventos .secao-legenda {
+    color: #c6e5d0;
+}
+
+.convite-eventos h2 {
+    color: var(--branco);
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.convite-eventos p {
+    max-width: 520px;
+    margin: 0 auto;
+    color: rgba(255,255,255,.88);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+.botao-eventos {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 15px 23px;
+    background: var(--branco);
+    color: var(--verde-escuro);
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background .2s ease,
+                color .2s ease;
+}
+
+.botao-eventos:hover {
+    background: var(--verde);
+    color: var(--branco);
+}
+
+.botao-eventos span {
+    font-size: 18px;
+}
+
+
+
+.footer {
+    background: var(--preto);
+    color: var(--branco);
+    text-align: center;
+    padding: 25px 15px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+}
+
+
+
+@media (max-width: 850px) {
+
+    .eventos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+    }
+
+    .eventos-banner {
+        padding: 85px 0;
+    }
+
+    .eventos-conteudo {
+        padding: 75px 0;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .eventos-banner {
+        padding: 70px 0;
+    }
+
+    .eventos-banner h1 {
+        font-size: 36px;
+    }
+
+    .eventos-banner p {
+        font-size: 13px;
+    }
+
+    .eventos-cabecalho {
+        display: block;
+        margin-bottom: 32px;
+    }
+
+    .eventos-cabecalho h2 {
+        font-size: 28px;
+    }
+
+    .eventos-cabecalho > p {
+        margin-top: 15px;
+    }
+
+    .eventos-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .evento-card {
+        border-radius: 8px;
+    }
+
+    .evento-info {
+        padding: 21px;
+    }
+
+    .evento-info h3 {
+        font-size: 20px;
+    }
+
+    .convite-eventos {
+        padding: 65px 20px;
+    }
+
+    .convite-eventos h2 {
+        font-size: 29px;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .evento-card,
+    .evento-imagem img,
+    .botao-eventos {
+        transition: none;
+    }
+
+    .evento-card:hover {
+        transform: none;
+    }
+}
